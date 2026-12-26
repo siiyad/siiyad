@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://siiyad.vercel.app">
-    <img src="./assets/hero.svg" alt="Muhammed Siyad — Web Developer" width="100%" />
+    <img src="./assets/header.svg" alt="Muhammed Siyad — Web Developer" width="100%" />
   </a>
 
   <br /><br />
