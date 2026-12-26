@@ -12,16 +12,22 @@
 
 ---
 
-### Featured Shipped Work
+### Featured Shipped Work (Auto-Synced Live Previews)
 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://devpulse-web.pages.dev/">
+        <img src="./assets/previews/devpulse.jpg" alt="DevPulse Live Preview" width="100%" />
+      </a>
       <h4><a href="https://devpulse-web.pages.dev/">DevPulse ↗</a></h4>
       <p>Collaborative developer platform and career hub built with a team.</p>
       <sub><code>React</code> <code>JavaScript</code> <code>Supabase</code> <code>Cloudflare</code></sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://pixel-kit.pages.dev/">
+        <img src="./assets/previews/pixel-kit.jpg" alt="Pixel-Kit Live Preview" width="100%" />
+      </a>
       <h4><a href="https://pixel-kit.pages.dev/">Pixel-Kit ↗</a></h4>
       <p>Animated UI component and website template library with live previews.</p>
       <sub><code>Next.js</code> <code>React</code> <code>Motion</code> <code>Tailwind</code></sub>
@@ -29,11 +35,17 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://downlodly.vercel.app/">
+        <img src="./assets/previews/downlodly.jpg" alt="Downlodly Live Preview" width="100%" />
+      </a>
       <h4><a href="https://downlodly.vercel.app/">Downlodly ↗</a></h4>
       <p>Zero-terminal web app for inspecting and converting open media streams.</p>
       <sub><code>Next.js</code> <code>Python</code> <code>FastAPI</code> <code>FFmpeg</code></sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://msdlabreserchai.vercel.app/">
+        <img src="./assets/previews/optimus-prime.jpg" alt="Optimus Prime Live Preview" width="100%" />
+      </a>
       <h4><a href="https://msdlabreserchai.vercel.app/">Optimus Prime ↗</a></h4>
       <p>AI models and news aggregator tracking releases in one unified feed.</p>
       <sub><code>Next.js</code> <code>Supabase</code> <code>Automation</code> <code>AI APIs</code></sub>
@@ -60,5 +72,5 @@
 ### Engineering Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=siiyad&bg_color=070B14&color=94A3B8&line=38BDF8&point=F8FAFC&area=true&area_color=0EA5E9&hide_border=true&custom_title=Commit%20Telemetry" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=siiyad&theme=tokyonight&hide_border=true&background=070B14&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideNums=F8FAFC&currStreakNum=F8FAFC&dates=94A3B8" alt="GitHub Streak" />
 </div>
