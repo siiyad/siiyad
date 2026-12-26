@@ -1,65 +1,64 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F172A,100:0284C7&height=180&section=header&text=Muhammed%20Siyad&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Web%20Developer%20%E2%80%A2%20UI%20Systems%20%E2%80%A2%20AI%20Tools&descAlignY=62&descSize=16" width="100%" />
-
   <a href="https://siiyad.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+live+web+apps%2C+UI+kits+%26+AI+tools;React+%7C+JavaScript+%7C+Redux+%7C+Python;Open+for+freelance+builds+%26+collaborations" alt="Typing SVG" />
+    <img src="./assets/hero.svg" alt="Muhammed Siyad — Web Developer" width="100%" />
   </a>
 
-  <p>
-    <a href="https://siiyad.vercel.app"><img src="https://img.shields.io/badge/Portfolio-siiyad.vercel.app-0284C7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-    <a href="https://www.linkedin.com/in/siiyad"><img src="https://img.shields.io/badge/LinkedIn-in/siiyad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-    <a href="mailto:mhdsiyad012@gmail.com"><img src="https://img.shields.io/badge/Email-Hire_Me-1E293B?style=for-the-badge&logo=gmail&logoColor=38BDF8" /></a>
-  </p>
+  <br /><br />
+
+  <a href="https://siiyad.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-siiyad.vercel.app-0B1120?style=flat-square&logo=vercel&logoColor=38BDF8&labelColor=0F172A" /></a>
+  <a href="https://www.linkedin.com/in/siiyad"><img src="https://img.shields.io/badge/LINKEDIN-in/siiyad-0B1120?style=flat-square&logo=linkedin&logoColor=38BDF8&labelColor=0F172A" /></a>
+  <a href="mailto:mhdsiyad012@gmail.com"><img src="https://img.shields.io/badge/FREELANCE-Contact_Me-0284C7?style=flat-square&logo=gmail&logoColor=FFFFFF&labelColor=0F172A" /></a>
 </div>
 
 ---
 
-### Shipped Projects
+### Featured Shipped Work
 
-| Project | What It Does | Live |
-| :--- | :--- | :--- |
-| **DevPulse** | Collaborative developer platform built with a team | [devpulse-web.pages.dev](https://devpulse-web.pages.dev/) |
-| **Pixel-Kit** | Animated UI component and website template library | [pixel-kit.pages.dev](https://pixel-kit.pages.dev/) |
-| **Downlodly** | Zero-terminal web app for inspecting and converting open media streams | [downlodly.vercel.app](https://downlodly.vercel.app/) |
-| **Optimus Prime** | AI models and news aggregator tracking releases in one place | [msdlabreserchai.vercel.app](https://msdlabreserchai.vercel.app/) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://devpulse-web.pages.dev/">DevPulse ↗</a></h4>
+      <p>Collaborative developer platform and career hub built with a team.</p>
+      <sub><code>React</code> <code>JavaScript</code> <code>Supabase</code> <code>Cloudflare</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://pixel-kit.pages.dev/">Pixel-Kit ↗</a></h4>
+      <p>Animated UI component and website template library with live previews.</p>
+      <sub><code>Next.js</code> <code>React</code> <code>Motion</code> <code>Tailwind</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://downlodly.vercel.app/">Downlodly ↗</a></h4>
+      <p>Zero-terminal web app for inspecting and converting open media streams.</p>
+      <sub><code>Next.js</code> <code>Python</code> <code>FastAPI</code> <code>FFmpeg</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://msdlabreserchai.vercel.app/">Optimus Prime ↗</a></h4>
+      <p>AI models and news aggregator tracking releases in one unified feed.</p>
+      <sub><code>Next.js</code> <code>Supabase</code> <code>Automation</code> <code>AI APIs</code></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Tech Stack
+### Core Stack & Focus
 
-**Frontend**
-<p>
-  <img src="https://skillicons.dev/icons?i=js,react,redux,nextjs,tailwind,html,css&theme=dark" />
-</p>
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend** | JavaScript, React, Redux, Next.js, Tailwind CSS, HTML5, CSS3 |
+| **Backend (Learning)** | Python, FastAPI, REST APIs, Supabase / PostgreSQL |
+| **Workflow & Deploy** | Git, GitHub Actions, Vercel, Cloudflare Pages |
 
-**Backend & Database (Exploring)**
-<p>
-  <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,supabase&theme=dark" />
-</p>
-
-**Tools & Deployment**
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,cloudflare&theme=dark" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,react,redux,nextjs,tailwind,html,css,py,fastapi,supabase,git,vercel,cloudflare&theme=dark&perline=13" />
 </p>
 
 ---
 
-### Activity & Contribution Arcade
+### Engineering Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=siiyad&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
-</div>
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siiyad/siiyad/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/siiyad/siiyad/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/siiyad/siiyad/output/pacman-contribution-graph-dark.svg" width="100%">
-</picture>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0F172A,100:0D1117&height=100&section=footer" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=siiyad&bg_color=070B14&color=94A3B8&line=38BDF8&point=F8FAFC&area=true&area_color=0EA5E9&hide_border=true&custom_title=Commit%20Telemetry" width="100%" />
 </div>
